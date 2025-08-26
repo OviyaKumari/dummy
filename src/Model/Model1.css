@@ -1,0 +1,10 @@
+.body{
+    height: 100px;
+    width: 100px;
+}
+.bgd{
+    justify-content: center;
+    background-color: aquamarine;
+    align-items: center;
+    
+}

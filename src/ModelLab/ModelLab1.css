@@ -1,0 +1,25 @@
+.navbar{
+    
+    height: 100px;
+    width: 1470px;
+    background-color:black;
+    display: flex;
+    padding-left: 50px;
+    padding-right: 100px; 
+    position: relative;
+    margin-top: -10px;
+    padding-top: 20px;
+    border-style: solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    border-color:lightgray;
+}
+.home{
+    padding-left: 1100px;
+}
+.about,.project,.contact{
+    padding-left: 20px;
+}
+a:hover{
+    color: aqua;
+}
